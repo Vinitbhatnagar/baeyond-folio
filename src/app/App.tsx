@@ -1,6 +1,7 @@
 import './App.css'
 import Scene from '../three/scene/Scene'
 import DesignPreview from './DesignPreview'
+import Hero from '../sections/Hero'
 import Preloader from '../components/preloader/Preloader'
 import { LoadingProvider } from '../context/LoadingContext'
 
@@ -14,6 +15,7 @@ export default function App() {
         <Scene />
       </div>
       <DesignPreview />
+      <Hero />
       <Preloader disabled={PRELOADER_DISABLED} />
     </LoadingProvider>
   )
