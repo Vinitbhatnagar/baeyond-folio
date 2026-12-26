@@ -1,0 +1,76 @@
+:root {
+  /* Colors */
+  --color-background: #0A0A0D;
+  --color-background-deep: #050507;
+  --color-surface: #121218;
+  --color-surface-elevated: #191920;
+
+  --color-text-primary: #F3EDE9;
+  --color-text-secondary: #A3A3AE;
+  --color-text-muted: #777783;
+
+  --color-accent: #ED91BD;
+  --color-accent-soft: #F5B6D3;
+  --color-accent-dark: #C56896;
+
+  --color-chrome: #C7C9D1;
+  --color-border: rgba(255, 255, 255, 0.09);
+  --color-border-active: rgba(237, 145, 189, 0.55);
+
+  --color-focus: #ED91BD;
+  --color-selection: #ED91BD;
+  --color-disabled: rgba(255, 255, 255, 0.25);
+  --color-overlay: rgba(5, 5, 7, 0.72);
+  --color-interactive-hover: rgba(237, 145, 189, 0.12);
+  --color-interactive-active: rgba(237, 145, 189, 0.2);
+
+  /* Fonts */
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+  /* Type scale */
+  --text-hero: clamp(3.5rem, 9vw, 10rem);
+  --text-display: clamp(3rem, 7vw, 8rem);
+  --text-heading: clamp(2rem, 4vw, 5rem);
+  --text-body-lg: clamp(1.1rem, 2vw, 1.5rem);
+  --text-body: 1rem;
+  --text-label: 0.75rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* Layout */
+  --container-max: 1440px;
+  --content-max: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 5rem);
+  --section-spacing: clamp(6rem, 12vw, 12rem);
+
+  /* Motion */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-smooth: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-enter: cubic-bezier(0.16, 1, 0.3, 1);
+
+  --duration-fast: 180ms;
+  --duration-normal: 350ms;
+  --duration-slow: 700ms;
+  --duration-cinematic: 1200ms;
+
+  /* Z-index */
+  --z-background: 0;
+  --z-canvas: 1;
+  --z-content: 10;
+  --z-navigation: 30;
+  --z-floating: 40;
+  --z-overlay: 60;
+  --z-loader: 100;
+}
